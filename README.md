@@ -1,5 +1,7 @@
 # 一切问题的答案
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25653660.svg)](https://doi.org/10.5281/zenodo.25653660)
+
 *谨以此文献给人民*
 
 **撰述者：4号图灵机**
@@ -74,3 +76,12 @@ SHA-256：
 ## 原始发布地址
 
 https://github.com/Turing4th/THE-ANSWER
+
+## 永久存档
+
+本作品已在 Zenodo 公开存档。
+
+- DOI：10.5281/zenodo.25653660
+- 永久链接：https://doi.org/10.5281/zenodo.25653660
+- 存档版本：v1.0.1
+- 发布日期：2026年12月26日
